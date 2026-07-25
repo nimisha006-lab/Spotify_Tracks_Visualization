@@ -11,7 +11,7 @@
 
 ## Images of Visualizations Created
 1. https://photos.app.goo.gl/s1a8wbETgLdMrfHT6
-2. ![Top 10 Genres](images/02_top_genres_bar.png)
+2. https://photos.app.goo.gl/C7NwpFDQouaFQatx8
 3. ![Explicit vs Non-Explicit](images/03_explicit_vs_nonexplicit_count.png)
 4. ![Danceability vs Popularity](images/04_danceability_vs_popularity_scatter.png)
 5. ![Energy Distribution](images/05_energy_distribution_box.png)
