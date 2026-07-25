@@ -12,10 +12,10 @@
 ## Images of Visualizations Created
 1. https://photos.app.goo.gl/s1a8wbETgLdMrfHT6
 2. https://photos.app.goo.gl/C7NwpFDQouaFQatx8
-3. ![Explicit vs Non-Explicit](images/03_explicit_vs_nonexplicit_count.png)
-4. ![Danceability vs Popularity](images/04_danceability_vs_popularity_scatter.png)
-5. ![Energy Distribution](images/05_energy_distribution_box.png)
-6. ![Correlation Heatmap](images/06_correlation_heatmap.png)
+3. https://photos.app.goo.gl/vdp9cTrcq9jgmUdFA
+4. https://photos.app.goo.gl/gfqRFYyfasQPtJUw8
+5. https://photos.app.goo.gl/hZ4XkhEWvmjQLNZv7
+6. https://photos.app.goo.gl/3YsdoJGhArJXWkJX6
 
 ## Data Cleaning Notes
 - Dropped the unused `Unnamed: 0` index column (this was needed *before* checking for duplicates — while it was still present, `df.duplicated()` always returned 0, since that column is a unique row number, so it silently masked real duplicate rows).
